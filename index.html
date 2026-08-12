@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+  <title>Aayush Bhatta | Full-Stack Developer & AI Builder</title>
+  <meta name="description"
+    content="Portfolio of Aayush Bhatta, a Full-Stack Developer and AI-focused builder from Nepal, creating polished web apps, intelligent digital experiences, and modern interfaces.">
+  <meta name="keywords"
+    content="Aayush Bhatta, Full-Stack Developer, AI Developer, Web Developer, UI/UX Designer, Nepal Developer, Portfolio">
+  <meta name="author" content="Aayush Bhatta">
+  <link rel="canonical" href="https://aayushbhatt.com.np/">
+  <link rel="icon" type="image/png" href="assets/dragon-easter-egg.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aayush Bhatta — Full-Stack Developer & AI Builder">
+  <meta property="og:description" content="Aayush Bhatta's portfolio — full-stack web development, AI integrations, responsive interfaces and UI/UX design.">
+  <meta property="og:url" content="https://aayushbhatt.com.np/">
+  <meta property="og:image" content="https://aayushbhatt.com.np/assets/aayush_photo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts: preconnected for faster first paint. -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css?v=final4">
+
+  <!-- Icons -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style id="social-brand-colors">
+/* Premium social icons: neutral by default, brand color on hover/focus. */
+.social-link,.social-icon,.contact-social a,footer a{
+  transition:color .25s ease,background-color .25s ease,border-color .25s ease,
+             box-shadow .25s ease,transform .25s ease;
+}
+.social-link:hover,.social-link:focus-visible,
+.social-icon:hover,.social-icon:focus-visible{transform:translateY(-2px)}
+a[href*="linkedin.com"]:hover,a[href*="linkedin.com"]:focus-visible{
+  color:#0a66c2!important;border-color:rgba(10,102,194,.45)!important;
+  box-shadow:0 0 22px rgba(10,102,194,.16)}
+a[href*="instagram.com"]:hover,a[href*="instagram.com"]:focus-visible{
+  color:#e1306c!important;border-color:rgba(225,48,108,.45)!important;
+  box-shadow:0 0 22px rgba(225,48,108,.14)}
+a[href*="facebook.com"]:hover,a[href*="facebook.com"]:focus-visible{
+  color:#1877f2!important;border-color:rgba(24,119,242,.45)!important;
+  box-shadow:0 0 22px rgba(24,119,242,.14)}
+a[href*="wa.me"]:hover,a[href*="wa.me"]:focus-visible{
+  color:#25d366!important;border-color:rgba(37,211,102,.48)!important;
+  box-shadow:0 0 22px rgba(37,211,102,.16)}
+a[href*="gmail.com"]:hover,a[href*="gmail.com"]:focus-visible,
+a[href*="mailto"]:hover,a[href*="mailto"]:focus-visible{
+  color:#ea4335!important;border-color:rgba(234,67,53,.45)!important;
+  box-shadow:0 0 22px rgba(234,67,53,.14)}
+a[href*="github.com"]:hover,a[href*="github.com"]:focus-visible{
+  color:#f0f0f0!important;border-color:rgba(255,255,255,.30)!important;
+  box-shadow:0 0 22px rgba(255,255,255,.10)}
+</style>
+
+</head>
+
+<body>
+  <a class="skip-link" href="#scroll-container">Skip to content</a>
+<!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Interactive spotlight follow -->
+  <div class="spotlight" id="spotlight"></div>
+
+  <!-- Volumetric Glow Orbs -->
+  <div class="volumetric-bg">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+
+  <!-- Header -->
+  <header>
+    <a href="#hero" class="logo magnetic">
+      AAYUSH<span>BHATTA</span>
+    </a>
+
+    <nav id="nav-menu" aria-label="Primary navigation">
+      <ul>
+        <li><a href="#about" class="magnetic">About</a></li>
+        <li><a href="#projects" class="magnetic">Works</a></li>
+        <li><a href="#skills" class="magnetic">Skills</a></li>
+        <li><a href="#services" class="magnetic">Services</a></li>
+        <li><a href="#experience" class="magnetic">Process</a></li>
+        <li><a href="#contact" class="magnetic">Contact</a></li>
+      </ul>
+    </nav>
+
+
+    <a href="#contact" class="btn-contact magnetic">Get In Touch</a>
+
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Open navigation" aria-controls="nav-menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Main Scroll Container -->
+  <main id="scroll-container" tabindex="-1">
+
+    <!-- 1. Hero Section (Full-Stack Developer + AI Builder + Portrait Image) -->
+    <section class="hero-sec" id="hero">
+      <div class="hero-grid">
+        <div class="hero-text-col">
+          <span class="hero-tag">Nepal &bull; Full-Stack Developer &bull; AI Builder</span>
+          <h1 class="hero-heading" id="hero-heading">
+            <span class="word-wrap"><span class="word-content">Building</span></span>
+            <span class="word-wrap"><span class="word-content">Intelligent</span></span><br>
+            <span class="word-wrap" style="color: var(--accent-color);"><span
+                class="word-content">Full-Stack</span></span>
+            <span class="word-wrap"><span class="word-content">&amp; AI Apps.</span></span>
+          </h1>
+          <p class="hero-sub" id="hero-sub">
+            Hi, I'm Aayush Bhatta — Full-Stack Developer &amp; AI Builder. I build fast, responsive web apps, practical backend systems, and AI-powered experiences with clean code and thoughtful user interfaces.
+          </p>
+          <div class="hero-ctas" id="hero-ctas">
+            <a href="#projects" class="btn-primary magnetic">Explore Projects <i
+                class="fa-solid fa-arrow-right"></i></a>
+            <a href="#contact" class="btn-secondary magnetic">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-image-col">
+          <div class="hero-photo-wrap" data-fallback="AAYUSH BHATTA">
+            <!-- PHOTO: Replace assets/aayush_photo.jpg with your real photo. Keep the same filename for zero-code changes. -->
+            <picture>
+              <source srcset="assets/aayush_photo.webp" type="image/webp">
+              <img src="assets/aayush_photo.jpg" alt="Portrait of Aayush Bhatta" class="hero-photo"
+                id="hero-portrait" width="695" height="665" fetchpriority="high" decoding="async">
+            </picture>
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              Available for Projects
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll down</span>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about">
+      <div class="sec-header">
+        <span class="sec-tag">01 / About Me</span>
+        <h2 class="sec-title">Full-Stack Developer & AI Builder</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm <span>Aayush Bhatta</span>, a Full-Stack Developer and AI-focused builder based in
+            <span>Nepal</span>. I create high-performance web apps, backend-powered experiences, and polished interfaces
+            that turn ideas into useful digital products.
+          </p>
+          <p>
+            I combine modern frontend development, backend APIs, databases, responsive design, and AI integrations with
+            user-centered thinking to build products that feel polished, useful, and ready for real-world use.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <h3 class="stat-val">03</h3>
+              <p>Featured Projects</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-val">01</h3>
+              <p>Responsive System</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-val">∞</h3>
+              <p>Ideas to Explore</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-skills-summary">
+          <div class="about-summary-box">
+            <h4><i class="fa-solid fa-layer-group"></i> Full-Stack Development</h4>
+            <p>Modern frontend interfaces connected to backend APIs, data flows, authentication-ready architecture, and responsive systems.</p>
+          </div>
+          <div class="about-summary-box">
+            <h4><i class="fa-solid fa-wand-magic-sparkles"></i> AI-Powered Experiences</h4>
+            <p>Practical AI integrations, automation ideas, intelligent workflows, and AI-assisted product experiences that stay useful and human-friendly.</p>
+          </div>
+          <div class="about-summary-box">
+            <h4><i class="fa-solid fa-pen-nib"></i> UI/UX & Performance</h4>
+            <p>Clear visual systems, responsive UX, fast assets, SEO fundamentals, and smooth interactions across devices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured Projects -->
+    <section id="projects">
+      <div class="sec-header">
+        <span class="sec-tag">02 / Selected Work</span>
+        <h2 class="sec-title">Selected Projects</h2>
+      </div>
+
+      <div class="projects-list">
+        <!-- Project 1: Little Star Public Secondary School -->
+        <div class="project-item">
+          <div class="project-media logo-card" data-fallback="LITTLE STAR">
+            <picture>
+              <source srcset="assets/littlestar_logo.webp" type="image/webp">
+              <img src="assets/littlestar_logo.jpg" alt="Little Star Public Secondary School project" width="1400" height="1203" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">01 / EDUCATION</span>
+            <h3 class="project-title">Little Star Public School</h3>
+            <p class="project-desc">
+              Responsive institutional website for Little Star Public Secondary School, bringing school information,
+              admissions, academics, notices, and essential resources into a clear, mobile-friendly experience.
+            </p>
+            <div class="project-tags">
+              <span>Web Portal</span>
+              <span>UI/UX Design</span>
+              <span>Responsive</span>
+            </div>
+            <a href="https://littlestarpsschool.edu.np" target="_blank" rel="noopener noreferrer"
+              class="btn-project-view magnetic">Visit Live Site <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 2: Third Eye Career Development Center -->
+        <div class="project-item">
+          <div class="project-media logo-card" data-fallback="THIRD EYE">
+            <picture>
+              <source srcset="assets/thirdeye_logo.webp" type="image/webp">
+              <img src="assets/thirdeye_logo.jpg" alt="Third Eye Career Development Center project" width="1200" height="1014" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">02 / CAREER &amp; DEVELOPMENT</span>
+            <h3 class="project-title">Third Eye Career Center</h3>
+            <p class="project-desc">
+              Responsive education and career website for Third Eye Career Development Center, focused on clear navigation,
+              course information, career-focused content, and a polished mobile experience.
+            </p>
+            <div class="project-tags">
+              <span>Frontend</span>
+              <span>Corporate UI</span>
+              <span>Interactive</span>
+            </div>
+            <a href="https://thirdeyecareer.com.np" target="_blank" rel="noopener noreferrer"
+              class="btn-project-view magnetic">Visit Live Site <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 3: Adarsh Vidya Niketan -->
+        <div class="project-item">
+          <div class="project-media logo-card avn-card" data-fallback="ADARSH VIDYA NIKETAN">
+            
+            <picture>
+              <source srcset="assets/avn_logo.webp" type="image/webp">
+              <img src="assets/avn_logo.png" alt="Adarsh Vidya Niketan project logo" width="449" height="445" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">03 / EDUCATION</span>
+            <h3 class="project-title">Adarsh Vidya Niketan</h3>
+            <p class="project-desc">
+              Responsive school website for Adarsh Vidya Niketan, organizing academics, admissions, courses, notices,
+              exam resources, and essential school information into one clear digital experience.
+            </p>
+            <div class="project-tags">
+              <span>School Website</span>
+              <span>Responsive</span>
+              <span>Academic Portal</span>
+            </div>
+            <a href="https://avnss.edu.np/" target="_blank" rel="noopener noreferrer"
+              class="btn-project-view magnetic">Visit Live Site <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div></div>
+    </section>
+
+    <!-- 4. Skills -->
+    <section id="skills">
+      <div class="sec-header">
+        <span class="sec-tag">03 / Core Skills</span>
+        <h2 class="sec-title">What I Build With</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card magnetic">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <h3 class="skill-name">HTML5 / CSS3</h3>
+          <p class="skill-desc">Semantic, accessible layout systems coupled with advanced CSS layout strategies,
+            variables, grid systems, and responsive design systems.</p>
+        </div>
+
+        <div class="skill-card magnetic">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <h3 class="skill-name">JavaScript</h3>
+          <p class="skill-desc">Modern ES6+ syntax, DOM interactions, events, asynchronous requests, form handling, and
+            lightweight modular browser code.</p>
+        </div>
+
+        <div class="skill-card magnetic">
+          <div class="skill-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 class="skill-name">Motion &amp; Interaction</h3>
+          <p class="skill-desc">Thoughtful micro-interactions, scroll-aware motion, hover states, and lightweight animation
+            that add polish without getting in the way.</p>
+        </div>
+
+        <div class="skill-card magnetic">
+          <div class="skill-icon"><i class="fa-solid fa-cube"></i></div>
+          <h3 class="skill-name">Performance</h3>
+          <p class="skill-desc">Responsive layouts, efficient assets, semantic structure, and interaction patterns designed
+            to keep the experience quick across phones, tablets, and desktops.</p>
+        </div>
+
+        <div class="skill-card magnetic">
+          <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h3 class="skill-name">Responsive Design</h3>
+          <p class="skill-desc">Layouts that adapt cleanly from compact phones to tablets, laptops, desktops, and large screens
+            without awkward overflow or cramped controls.</p>
+        </div>
+
+        <div class="skill-card magnetic">
+          <div class="skill-icon"><i class="fa-brands fa-figma"></i></div>
+          <h3 class="skill-name">UI/UX Design</h3>
+          <p class="skill-desc">User-centric conceptual design in Figma focusing on information hierarchy, cognitive
+            flow, grid systems, typography, and premium user interaction.</p>
+        </div>
+      
+        <div class="skill-card magnetic">
+          <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+          <h3 class="skill-name">Backend &amp; APIs</h3>
+          <p class="skill-desc">Building and connecting server-side logic, REST-style APIs, data flows, validation, and integrations that power web applications.</p>
+        </div>
+        <div class="skill-card magnetic">
+          <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3 class="skill-name">AI Integration</h3>
+          <p class="skill-desc">Designing practical AI-powered features, intelligent workflows, automation, and API-based model integrations for modern products.</p>
+        </div>
+</div>
+    </section>
+
+    <!-- 5. Services -->
+    <section id="services">
+      <div class="sec-header">
+        <span class="sec-tag">04 / Services</span>
+        <h2 class="sec-title">What I Do</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card"> <span class="service-num">01</span> <h3 class="service-title">Full-Stack Development</h3> <p class="service-desc">Building responsive web applications across the interface, backend logic, APIs, data flows, and production-ready integrations.</p> </div>
+        <div class="service-card"> <span class="service-num">02</span> <h3 class="service-title">AI Integration &amp; Automation</h3> <p class="service-desc">Adding useful AI features, model/API integrations, intelligent workflows, and automation without sacrificing product usability.</p> </div>
+        <div class="service-card"> <span class="service-num">03</span> <h3 class="service-title">UI/UX &amp; Interaction</h3> <p class="service-desc">Shaping clear layouts, visual hierarchy, responsive flows, motion, and practical interfaces that are easy to understand and use.</p> </div>
+      </div>
+    </div>
+    </section>
+    <!-- 6. Experience -->
+    <section id="experience">
+      <div class="sec-header">
+        <span class="sec-tag">05 / My Process</span>
+        <h2 class="sec-title">How I Work</h2>
+      </div>
+
+      <div class="experience-timeline">
+        <div class="exp-item">
+          <span class="exp-year">01</span>
+          <h3 class="exp-role">Discover</h3>
+          <span class="exp-company">Goals &amp; Structure</span>
+          <p class="exp-details">I start by understanding the purpose of the site, the people using it, the content that matters,
+            and the actions visitors should be able to take.</p>
+        </div>
+
+        <div class="exp-item">
+          <span class="exp-year">02</span>
+          <h3 class="exp-role">Design</h3>
+          <span class="exp-company">Visual Direction</span>
+          <p class="exp-details">I turn that structure into a clear visual system with strong hierarchy, responsive layouts,
+            readable typography, and interaction details that support the content.</p>
+        </div>
+
+        <div class="exp-item">
+          <span class="exp-year">03</span>
+          <h3 class="exp-role">Build</h3>
+          <span class="exp-company">Responsive Frontend</span>
+          <p class="exp-details">I build, test, and refine the experience across screen sizes, focusing on clean code,
+            fast loading, accessible controls, and a dependable final result.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="contact-modern" aria-labelledby="contact-title">
+      <div class="contact-shell">
+        <div class="contact-main">
+          <div class="contact-kicker"><span></span> LET'S CONNECT</div>
+          <h2 class="contact-hero-title" id="contact-title">Let's Build Something<br><em>Amazing</em> Together.</h2>
+          <p class="contact-hero-copy">Have a project in mind or just want to say hi?<br class="desktop-only"> I'd love to hear from you.</p>
+          <a class="whatsapp-cta magnetic" href="https://wa.me/9779767665996?text=Hi%20Aayush%2C%20I%20want%20to%20work%20with%20you." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>LET'S WORK TOGETHER</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <div class="contact-form-panel">
+            <div class="contact-form-heading">
+              <span class="contact-form-eyebrow">SEND A MESSAGE</span>
+              <h3>Tell me about your project.</h3>
+              <p>Fill in the details below and I’ll get back to you.</p>
+            </div>
+            <form class="contact-form contact-form-modern" id="contact-form" action="https://formsubmit.co/aayushbhatt.mj@gmail.com" method="POST" accept-charset="UTF-8" autocomplete="on">
+              <input type="hidden" name="_subject" value="New Portfolio Message — aayushbhatt.com.np">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_url" value="https://aayushbhatt.com.np/">
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="form-honeypot" aria-hidden="true">
+              <div class="contact-form-row">
+                <div class="form-group-modern">
+                  <label for="form-name">Your name <span>*</span></label>
+                  <div class="form-control-wrap">
+                    <input type="text" id="form-name" name="name" class="form-input-modern" placeholder="e.g. Aayush" autocomplete="name" required>
+                    <i class="fa-regular fa-user" aria-hidden="true"></i>
+                  </div>
+                </div>
+                <div class="form-group-modern">
+                  <label for="form-email">Email address <span>*</span></label>
+                  <div class="form-control-wrap">
+                    <input type="email" id="form-email" name="email" class="form-input-modern" placeholder="you@example.com" autocomplete="email" required>
+                    <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="form-group-modern">
+                <label for="form-subject">Subject</label>
+                <div class="form-control-wrap">
+                  <input type="text" id="form-subject" name="subject" class="form-input-modern" placeholder="What can I help you with?" autocomplete="off">
+                  <i class="fa-solid fa-list" aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="form-group-modern textarea-modern">
+                <label for="form-message">Message <span>*</span></label>
+                <div class="form-control-wrap">
+                  <textarea id="form-message" name="message" class="form-input-modern" rows="5" placeholder="Tell me a little about your idea, project, or question..." required></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn-submit btn-submit-modern magnetic">
+                <span>Send Message</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+              <p class="contact-privacy"><i class="fa-solid fa-lock" aria-hidden="true"></i> Your details are used only to respond to your message.</p>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+        <aside class="contact-card-modern">
+          <div class="contact-card-kicker"><span></span> GET IN TOUCH</div>
+          <a class="contact-info-row magnetic" href="https://mail.google.com/mail/?view=cm&fs=1&to=aayushbhatt.mj%40gmail.com&su=Project%20Inquiry" target="_blank" rel="noopener noreferrer"><span class="contact-info-icon"><i class="fa-regular fa-envelope"></i></span><span class="contact-info-copy"><strong>Email</strong><small>aayushbhatt.mj@gmail.com</small></span><i class="fa-solid fa-arrow-up-right-from-square contact-row-arrow"></i></a>
+          <a class="contact-info-row magnetic" href="https://wa.me/9779767665996?text=Hi%20Aayush%2C%20I%20want%20to%20work%20with%20you." target="_blank" rel="noopener noreferrer"><span class="contact-info-icon"><i class="fa-brands fa-whatsapp"></i></span><span class="contact-info-copy"><strong>WhatsApp</strong><small>Let's work together</small></span><i class="fa-solid fa-arrow-up-right-from-square contact-row-arrow"></i></a>
+          <div class="contact-info-row"><span class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></span><span class="contact-info-copy"><strong>Location</strong><small>Mahendranagar, Nepal</small></span></div>
+          <div class="contact-info-row"><span class="contact-info-icon"><i class="fa-regular fa-clock"></i></span><span class="contact-info-copy"><strong>Availability</strong><small>Available for new projects</small></span><span class="availability-pill"><span></span> Open</span></div>
+          <div class="contact-info-row"><span class="contact-info-icon"><i class="fa-regular fa-paper-plane"></i></span><span class="contact-info-copy"><strong>Response Time</strong><small>Usually within 24 hours</small></span></div>
+          <div class="contact-card-divider"></div>
+          <div class="contact-social-title">LET'S CONNECT ON</div>
+          <div class="contact-socials">
+            <a href="https://github.com/aayushbhattmj-design" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="magnetic"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/ayush-bhatt-2a11b73a5/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="magnetic"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/aayush.bhatt.188" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="magnetic"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/aay_ush_bhatt_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="magnetic"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/9779767665996?text=Hi%20Aayush%2C%20I%20want%20to%20work%20with%20you." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="magnetic"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aayushbhatt.mj%40gmail.com&su=Project%20Inquiry" target="_blank" rel="noopener noreferrer" aria-label="Email" class="magnetic"><i class="fa-regular fa-envelope"></i></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="footer-modern">
+      <div class="footer-inner">
+        <div class="footer-topline">
+          <a href="#hero" class="logo magnetic footer-logo">AAYUSH<span>BHATTA</span></a>
+          <div class="footer-status"><span></span> AVAILABLE FOR NEW PROJECTS</div>
+          <a href="#contact" class="footer-cta magnetic">LET'S WORK TOGETHER <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="footer-main">
+          <div class="footer-intro">
+            <p>Full-Stack Developer &amp; AI Builder crafting modern, fast, and visually striking digital experiences from frontend to backend.</p>
+            <a class="footer-email" href="https://mail.google.com/mail/?view=cm&fs=1&to=aayushbhatt.mj%40gmail.com&su=Project%20Inquiry" target="_blank" rel="noopener noreferrer">aayushbhatt.mj@gmail.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+
+          <div class="footer-links-group">
+            <span class="footer-label">EXPLORE</span>
+            <div class="footer-link-row">
+              <a href="#about">About</a><a href="#projects">Works</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#experience">Process</a><a href="#contact">Contact</a>
+            </div>
+          </div>
+
+          <div class="footer-social-group">
+            <span class="footer-label">CONNECT</span>
+            <div class="footer-social-row">
+              <a href="https://github.com/aayushbhattmj-design" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="magnetic"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/ayush-bhatt-2a11b73a5/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="magnetic"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://www.facebook.com/aayush.bhatt.188" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="magnetic"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/aay_ush_bhatt_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="magnetic"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://wa.me/9779767665996?text=Hi%20Aayush%2C%20I%20want%20to%20work%20with%20you." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="magnetic"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom-modern">
+          <p>&copy; 2026 Aayush Bhatta. All rights reserved.</p>
+          <span class="footer-code-mark">&lt;/&gt;</span>
+          <p>Designed &amp; Developed with <span class="footer-heart">♥</span> by Aayush Bhatta</p>
+          <a href="#hero" class="back-top-modern magnetic" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+      </div>
+    </footer>
+
+
+
+  </main>
+  <script src="essential.js?v=41" defer></script>
+  <script src="script.js?v=41" defer></script>
+</body>
+
+</html>
