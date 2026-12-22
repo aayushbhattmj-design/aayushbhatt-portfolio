@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, follow">
+  <title>Thank You | Aayush Bhatta</title>
+  <meta name="description" content="Thanks for getting in touch with Aayush Bhatta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=final5">
+  <style>
+    .thank-you-page {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+    }
+
+    .thank-you-card {
+      width: min(100%, 620px);
+      padding: clamp(28px, 6vw, 56px);
+      text-align: center;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, .35);
+    }
+
+    .thank-you-icon {
+      width: 64px;
+      height: 64px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 24px;
+      color: #fff;
+      background: var(--accent-color);
+      border-radius: 50%;
+      font-size: 30px;
+    }
+
+    .thank-you-card h1 {
+      margin-bottom: 14px;
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 7vw, 3.25rem);
+      line-height: 1.1;
+    }
+
+    .thank-you-card p {
+      max-width: 46ch;
+      margin: 0 auto 28px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    .thank-you-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .thank-you-actions a {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border: 1px solid var(--border-color);
+      border-radius: 999px;
+      color: var(--text-primary);
+      text-decoration: none;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+
+    .thank-you-actions a:hover,
+    .thank-you-actions a:focus-visible {
+      border-color: var(--accent-color);
+      transform: translateY(-2px);
+    }
+
+    .thank-you-actions .thank-you-home {
+      color: #fff;
+      background: var(--accent-color);
+      border-color: var(--accent-color);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .thank-you-actions a {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="thank-you-page">
+    <section class="thank-you-card" aria-labelledby="thank-you-title">
+      <div class="thank-you-icon" aria-hidden="true">✓</div>
+      <h1 id="thank-you-title">Message received</h1>
+      <p>Thanks for reaching out. Your message has been sent, and I’ll get back to you as soon as I can.</p>
+      <div class="thank-you-actions">
+        <a class="thank-you-home" href="/#hero">Return to home</a>
+        <a href="https://wa.me/9779767665996?text=Hi%20Aayush%2C%20I%20just%20sent%20a%20message%20through%20your%20website." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

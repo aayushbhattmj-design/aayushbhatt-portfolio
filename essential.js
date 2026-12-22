@@ -5,71 +5,36 @@
   const init = () => {
     const form = document.getElementById('contact-form');
 
-    if (form && !form.dataset.ajaxBound) {
-      form.dataset.ajaxBound = 'true';
+    if (form && !form.dataset.submitBound) {
+      form.dataset.submitBound = 'true';
 
-      form.addEventListener('submit', async event => {
-        event.preventDefault();
-
+      form.addEventListener('submit', () => {
         const submit = form.querySelector('.btn-submit-modern');
         const label = submit?.querySelector('span');
         const status = document.getElementById('form-status');
 
         if (submit) submit.disabled = true;
-        if (submit) submit.setAttribute('aria-busy', 'true');
+        submit?.setAttribute('aria-busy', 'true');
         if (label) label.textContent = 'Sending…';
         if (status) {
           status.textContent = 'Sending your message…';
           status.className = 'form-status is-sending';
         }
+      });
 
-        const controller = new AbortController();
-        const timeoutId = window.setTimeout(() => controller.abort(), 15000);
+      window.addEventListener('pageshow', () => {
+        const submit = form.querySelector('.btn-submit-modern');
+        const label = submit?.querySelector('span');
+        const status = document.getElementById('form-status');
 
-        try {
-          const response = await fetch('https://formsubmit.co/ajax/aayushbhatt.mj@gmail.com', {
-            method: 'POST',
-            headers: { Accept: 'application/json' },
-            body: new FormData(form),
-            signal: controller.signal
-          });
-
-          let result = null;
-          try { result = await response.json(); } catch (_) {}
-
-          if (!response.ok || (result && (result.success === false || result.success === 'false'))) {
-            throw new Error(result?.message || 'Unable to send your message.');
-          }
-
-          form.reset();
-          if (status) {
-            status.textContent = '✓ Message sent successfully. I’ll get back to you soon.';
-            status.className = 'form-status is-success';
-          }
-          if (label) label.textContent = 'Message Sent';
-
-          window.setTimeout(() => {
-            if (label) label.textContent = 'Send Message';
-            if (submit) {
-              submit.disabled = false;
-              submit.removeAttribute('aria-busy');
-            }
-          }, 2600);
-        } catch (error) {
-          console.error('Contact form error:', error);
-          if (status) {
-            status.textContent = error?.name === 'AbortError'
-              ? '✕ The request took too long. Please try again or use WhatsApp/email.'
-              : '✕ Couldn’t send the message. Please try again or use WhatsApp/email.';
-            status.className = 'form-status is-error';
-          }
-          if (label) label.textContent = 'Try Again';
-          if (submit) {
-            submit.disabled = false;
-            submit.removeAttribute('aria-busy');
-          }
-        } finally {
-          window.clearTimeout(timeoutId);
+        if (submit) {
+          submit.disabled = false;
+          submit.removeAttribute('aria-busy');
+        }
+        if (label) label.textContent = 'Send Message';
+        if (status?.classList.contains('is-sending')) {
+          status.textContent = '';
+          status.className = 'form-status';
         }
       });
     }
